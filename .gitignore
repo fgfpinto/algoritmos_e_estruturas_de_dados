@@ -1,0 +1,24 @@
+# Compilados C
+*.o
+*.out
+*.exe
+*.gch
+
+# Arquivos temporários e de backup
+*~
+*.swp
+*.swo
+.DS_Store
+
+# Diretórios de build
+/build/
+/bin/
+
+# Arquivos de log
+*.log
+
+# Notebooks temporários
+*.ipynb_checkpoints/
+
+# Outros arquivos e pastas ocultas do sistema
+Thumbs.db
